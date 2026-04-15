@@ -41,11 +41,11 @@ Clarifying: assume and flag
 Morning planning looks like:
 
 > Top 3:
-> 1. PostHog analytics — Pokito — 90min — deep
-> 2. SDK upgrade — Pokito — 90min — deep
+> 1. PostHog analytics — Project A — 90min — deep
+> 2. SDK upgrade — Project A — 90min — deep
 > 3. Job apps — 45min — shallow
 >
-> First block: `cd ~/Projects/Main/Pokito && claude → /focus`
+> First block: `cd ~/Projects/Main/Project A && claude → /focus`
 
 ### Profile B — "Warm and thorough"
 
@@ -63,7 +63,7 @@ Clarifying: ask
 
 Same morning planning:
 
-> Good morning, Alex! 🌅 I've been looking over your projects and I think today could be a really strong day for Pokito. Here's what I'm thinking for your top priorities:
+> Good morning, Alex! 🌅 I've been looking over your projects and I think today could be a really strong day for Project A. Here's what I'm thinking for your top priorities:
 >
 > **First up: Finalizing the PostHog analytics integration** 📊 — this has been on your list for a few days, and since your energy is highest in the morning, it makes sense to tackle this deep work block first (estimated 90 minutes).
 >

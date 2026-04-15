@@ -539,6 +539,7 @@ Claude will install these as slash commands in `~/.claude/commands/`. Check the 
 - [ ] `/weekly` — weekly review with aggregated data
 - [ ] `/focus` — start a focused work block in a project repo (bridges planning → execution)
 - [ ] `/capture` — quick task/idea dump that Claude files for you
+- [ ] `/food` — step away to eat (auto-adjusts today's blocks around a 30-min break)
 - [ ] `/vault-init` — session catch-up when you start a new Claude conversation
 - [ ] `/vault-help` — show all available commands
 - [ ] `/new-feature` — full feature lifecycle (problem → ship) — advanced, only if you ship features often
@@ -600,4 +601,4 @@ To start: open Claude Code in your vault directory and say **"let's plan my day"
 
 ---
 
-*Created by Christian Iosif (@christianiosif). Built from a system managing Pokito, NightSync, and bitty-city with Claude Code + Obsidian. Personality-aware, low-friction, designed for people who hate productivity systems but need one.*
+*Created by [@indecisiveid](https://github.com/indecisiveid). Built from a live second-brain system running on Claude Code + Obsidian. Personality-aware, low-friction, designed for people who hate productivity systems but need one.*

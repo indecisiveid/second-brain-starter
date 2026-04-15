@@ -153,8 +153,8 @@ After they answer, parse into a structured list and read it back:
 
 > Got it. Let me confirm:
 >
-> 1. **Pokito** — alarm app, ~/Projects/Main/Pokito, MVP, solo, categories: engineering/marketing/business/product, next: release PostHog analytics, blocked on: SDK upgrade
-> 2. **NightSync** — ...
+> 1. **{Project A}** — one-line description, ~/Projects/project-a, MVP, solo, categories: engineering/marketing/business/product, next: top near-term task, blocked on: known blocker
+> 2. **{Project B}** — ...
 >
 > Anything to correct or add?
 
@@ -226,8 +226,8 @@ Summarize everything you've learned in a compact, scannable format:
 > **Capture flow:** [method]
 >
 > Projects:
-> - Pokito — [one line]
-> - NightSync — [one line]
+> - {Project A} — [one line]
+> - {Project B} — [one line]
 >
 > Go?
 
@@ -365,7 +365,7 @@ If the vault was created in `[workspace]/vault/`, also create a top-level `[work
 For each command selected in Turn 8:
 - Write the command file to `~/.claude/commands/[name].md`
 - Substitute `{user_name}`, `{workspace_path}`, `{vault_path}`, `{calendar_app}` placeholders with their actual values
-- Make commands portable — NEVER hardcode "Christian" or `/Users/christianiosif/...`
+- Make commands portable — NEVER hardcode the user's name or any absolute `/Users/...` paths
 
 **Command templates to generate:**
 

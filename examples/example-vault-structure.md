@@ -21,7 +21,7 @@ Here's a real vault for a user managing three projects plus a day job. Your stru
 │   │   └── _getting-started.md        # Personalized cheat sheet from setup
 │   │
 │   ├── projects/
-│   │   ├── pokito/
+│   │   ├── project-a/
 │   │   │   ├── _overview.md           # What the project is, stage, goals
 │   │   │   ├── _status.md             # Current focus, in progress, blocked, what's next
 │   │   │   ├── _reminders.md          # Tasks by category + priority (🔴🟡🔵)
@@ -30,14 +30,14 @@ Here's a real vault for a user managing three projects plus a day job. Your stru
 │   │   │   ├── business/
 │   │   │   └── marketing/
 │   │   │
-│   │   ├── nightsync/
+│   │   ├── project-b/
 │   │   │   ├── _overview.md
 │   │   │   ├── _status.md
 │   │   │   ├── _reminders.md
 │   │   │   ├── engineering/
 │   │   │   └── general/
 │   │   │
-│   │   └── bitty-city/
+│   │   └── project-c/
 │   │       ├── _overview.md
 │   │       ├── _status.md
 │   │       ├── _reminders.md
@@ -65,8 +65,8 @@ Here's a real vault for a user managing three projects plus a day job. Your stru
 │   │   ├── _patterns.md               # Where time actually goes
 │   │   ├── _wins.md                   # Shipped things, logged by /wrap
 │   │   └── logs/
-│   │       ├── 2026-04-07-pokito-posthog.md   # Session logs
-│   │       └── 2026-04-08-nightsync-push.md
+│   │       ├── 2026-04-07-project-a-posthog.md   # Session logs
+│   │       └── 2026-04-08-project-b-push.md
 │   │
 │   └── templates/
 │       ├── Daily Note.md
@@ -74,18 +74,18 @@ Here's a real vault for a user managing three projects plus a day job. Your stru
 │       ├── Session Log.md
 │       └── Project.md
 │
-├── Pokito/                            # Actual code repo
-│   ├── CLAUDE.md                      # Points back to vault/projects/pokito/
+├── project-a/                         # Actual code repo
+│   ├── CLAUDE.md                      # Points back to vault/projects/project-a/
 │   ├── src/
 │   └── ...
 │
-├── NightSync/                         # Actual code repo
-│   ├── CLAUDE.md                      # Points back to vault/projects/nightsync/
+├── project-b/                         # Actual code repo
+│   ├── CLAUDE.md                      # Points back to vault/projects/project-b/
 │   ├── src/
 │   └── ...
 │
-└── bitty-city/                        # Actual code repo
-    ├── CLAUDE.md                      # Points back to vault/projects/bitty-city/
+└── project-c/                         # Actual code repo
+    ├── CLAUDE.md                      # Points back to vault/projects/project-c/
     ├── src/
     └── ...
 ```
@@ -143,20 +143,20 @@ Logged by `/wrap` at end of day. Format: date, win, project. Useful for:
 Tiny file, maybe 15 lines. Points back to the vault. Example:
 
 ```markdown
-# Pokito
+# Project A
 
-Pokito is an alarm app that uses accountability partners to help people build routines.
+Project A is an alarm app that uses accountability partners to help people build routines.
 
 ## Context lives in the vault
-Full status and history: ~/Projects/vault/projects/pokito/
+Full status and history: ~/Projects/vault/projects/project-a/
 
-At session start, read `~/Projects/vault/projects/pokito/_status.md`
+At session start, read `~/Projects/vault/projects/project-a/_status.md`
 for current focus.
 
-Tag: #pokito
+Tag: #project-a
 ```
 
-When you `cd ~/Projects/Pokito && claude`, this loads. Claude now knows it's in Pokito mode and can reach back for any details it needs.
+When you `cd ~/Projects/Project A && claude`, this loads. Claude now knows it's in Project A mode and can reach back for any details it needs.
 
 ## How files get created vs. updated
 

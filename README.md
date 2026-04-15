@@ -9,7 +9,7 @@ Run one command. Answer nine questions. Get a vault, slash commands, and a Claud
 ## What you get
 
 - **An Obsidian vault** — markdown files tracking your projects, daily plans, wins, and patterns. You can browse it in Obsidian, but you'll mostly just talk to Claude about it.
-- **Slash commands** — `/morning`, `/wrap`, `/weekly`, `/focus`, `/capture`, `/vault-init`, `/vault-help`. How you'll use the system day-to-day.
+- **Slash commands** — `/morning`, `/wrap`, `/weekly`, `/focus`, `/capture`, `/food`, `/vault-init`, `/vault-help` (and optional `/new-feature` for software projects). How you'll use the system day-to-day.
 - **A personality-aware config** — the system adapts to how *you* work. Low-organization users get Claude-driven everything. High-organization users get detailed templates. Stressed users get aggressive win-logging. You don't fill forms — the system fills them for you.
 - **A communication style block** — you tell Claude how to talk to you once (terse? warm? no emojis? push back hard?) and it honors that in every session.
 - **Expert toolkits** — optional Claude plugins for document generation, marketing, frontend design, and general productivity. Installed automatically if you want them.
@@ -156,6 +156,6 @@ Edit `vault/CLAUDE.md` directly. The Communication Style block is near the top. 
 
 ## Credits
 
-Built by [@indecisiveid](https://github.com/indecisiveid) on top of Claude Code + Obsidian. Designed from managing three active projects solo with 3% conscientiousness and 96% extraversion — aka the exact kind of person who normally abandons productivity tools after a week.
+Built by [@indecisiveid](https://github.com/indecisiveid) on top of Claude Code + Obsidian. Designed from the perspective of a solo operator with very low conscientiousness and very high extraversion — aka the exact kind of person who normally abandons productivity tools after a week.
 
 If this helps you, star the repo. If it doesn't, open an issue and tell me why.

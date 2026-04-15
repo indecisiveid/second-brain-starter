@@ -120,7 +120,7 @@ You don't have to remember what you were working on. The vault remembered for yo
 
 `/morning` ends by telling you where to go next:
 
-> "Your first deep block is **Finalize PostHog analytics** (Pokito). Start here: `cd ~/Projects/Main/Pokito && claude`, then `/focus`. The project-Claude will pull the context from the vault."
+> "Your first deep block is **Finalize analytics integration** (Project A). Start here: `cd ~/Projects/project-a && claude`, then `/focus`. The project-Claude will pull the context from the vault."
 
 So your morning looks like:
 
