@@ -12,6 +12,47 @@ Build {user_name}'s plan for today. This is a ~5 minute conversation.
    - Let them answer conversationally — they say what happened, you update the daily note and session log.
    - THEN proceed to today's planning.
 
+1b. **Yesterday's calendar diff (Planned vs. Actual):**
+   Before (or immediately after) the close-out question above, read yesterday's actual calendar events and compare them to the planned time blocks in that daily note. This turns the close-out from "what got done?" into "calendar shows X and Y — confirm or correct?" — which is faster and more accurate.
+
+   - **Read yesterday's calendar events** via the configured calendar tool ({calendar_app}) — the read must return the calendar name for each event. On macOS, AppleScript is typically the most reliable:
+     ```applescript
+     tell application "Calendar"
+         set yesterday to (current date) - (1 * days)
+         set hours of yesterday to 0
+         set minutes of yesterday to 0
+         set seconds of yesterday to 0
+         set endOfYesterday to yesterday + (1 * days)
+         set output to ""
+         repeat with cal in calendars
+             set calName to name of cal
+             set theEvents to (every event of cal whose start date ≥ yesterday and start date < endOfYesterday)
+             repeat with e in theEvents
+                 set output to output & "Calendar: " & calName & " | Event: " & summary of e & " | Start: " & start date of e & " | End: " & end date of e & linefeed
+             end repeat
+         end repeat
+         return output
+     end tell
+     ```
+   - **Filter to {user_name}'s own calendars only** (same filter as step 3 — exclude shared/other people's calendars).
+   - **Parse the daily note's `## Time Blocks` table** to get planned blocks with their durations and project areas.
+   - **Classify each actual calendar event by project area** using the calendar name. The project × category → calendar mapping comes from `{vault_path}/CLAUDE.md` (Calendar Integration section) — same mapping that `/morning` uses to create blocks. For events on a generic catch-all calendar (e.g., `General - Time Block`), classify by event title (e.g., "Gym" → exercise, "Lunch" → skip).
+   - **Calculate planned vs. actual hours per area.** For actual hours, use the event duration (end - start). Exclude lunch, breaks, and planning blocks from both totals.
+   - **Show a compact diff:**
+     ```
+     📊 Yesterday (YYYY-MM-DD): Planned Xh → Actual Yh
+       {Area 1}:  3h planned → 2h actual
+       {Area 2}:  2h planned → 2h actual
+       {Area 3}:  1h planned → 0h actual (skipped)
+       Flexible:  1h planned → 1.5h actual
+       ──
+       Blocks moved/added:  [list any calendar events not in the plan]
+       Blocks skipped:      [list any planned blocks with no matching event]
+     ```
+   - **Feed this into the close-out conversation.** Instead of asking "which got done?" from scratch, show the diff and ask {user_name} to confirm or correct: "Calendar shows you did X and skipped Y — accurate, or did anything change?"
+   - **Update `{vault_path}/productivity/_patterns.md`** Planned vs. Actual table if a row for that week exists. If not, create the row. (This is how the system learns where the user's plan-vs-reality gap consistently shows up.)
+   - If no daily note exists for yesterday (e.g., weekend with no plan), skip this step silently.
+
 2. **Check if it's Monday.** If yes, run the weekly planning block (see below) BEFORE the daily plan.
 
 ## Monday — Weekly Planning Block
